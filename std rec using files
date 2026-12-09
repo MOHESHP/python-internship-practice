@@ -1,0 +1,31 @@
+
+import json
+
+# Get student details
+name = input("Enter student name: ")
+age = int(input("Enter student age: "))
+department = input("Enter department: ")
+
+# Store details in a dictionary
+student = {
+    "name": name,
+    "age": age,
+    "department": department
+}
+
+# Save student details into JSON file
+with open("student.json", "w") as file:
+    json.dump(student, file, indent=4)
+
+print("\nStudent details saved successfully!")
+
+# Read student details from JSON file
+with open("student.json", "r") as file:
+    saved_student = json.load(file)
+
+# Display saved information
+print("\nStudent Details:")
+print("Name:", saved_student["name"])
+print("Age:", saved_student["age"])
+print("Department:", saved_student["department"])
+ 
