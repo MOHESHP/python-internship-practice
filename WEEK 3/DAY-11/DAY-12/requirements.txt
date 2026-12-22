@@ -1,0 +1,13 @@
+fastapi==0.165.2
+uvicorn==0.55.0
+SQLAlchemy==2.1.10
+alembic==1.20.1
+pydantic==2.14.4
+python-dotenv==1.2.4
+argon2-cffi==25.1.0
+python-multipart==0.0.34
+pytest==9.2.0
+httpx==0.29.0
+ruff==0.17.8
+PyJWT==2.15.1
+pwdlib[argon2]==0.4.2
