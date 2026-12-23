@@ -4,12 +4,6 @@ __pycache__/
 .DS_Store
 .env
 .vscode/
-# Environment variables
-.env
-DAY-12-backup/
-# Local databases
 *.db
-
-# Test and lint caches
 .pytest_cache/
 .ruff_cache/
